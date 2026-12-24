@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!--
+    html forms 
+    forms are used to collect user input 
+    ex:
+    registerration,login,job applications,etc
+    
+    forms are defined with form tag
+    text fields are defined with input tag
+    label are used to provide the hint about the input tag
+    
+    attributes
+    1)type
+    it controls the behaviour of a input tag
+    2)for and id
+    it is used to connect the label with the input
+    
+    3)name
+    it will provide 
+    
+    1)registraction form
+    2)form submitco-->
+
+
+    <form action="">
+        <label for="">enter username:</label>
+        <input id="un" name="username" type="text"> <br>
+        <label for="">enter password:</label>
+        <input id="pw" name="password" type="password"><br>
+        <label for="">enter email:</label>
+        <input type="email" name="email"><br>
+
+        <label for="">select your slot</label>
+        <input type="datetime-local"><br>
+
+        <label for="">generate weekly reports</label>
+        <input type="week"><br>
+
+        <label for="">generate monthly reports</label>
+        <input type="month"><br>
+
+        <label for="">upload your resume</label>
+        <input type="file"><br>
+
+        <label for="">search your fav product</label>
+        <input type="search"><br>
+
+        <label for="">select your expertise</label>
+        <input type="range"><br>
+
+        <label for="">upload your linked url</label>
+        <input type="url"><br>
+
+        <label for="">Enter quantity</label>
+        <input type="number"><br>
+
+
+
+        <button type="submit">submit</button>
+        <button type="reset">reset</button>
+
+
+    </form>
+
+    <form action="">
+        select your stack<br>
+        <input type="radio" id="py" name="stack" value="pythonstack">
+        <label for="py">pythonstack</label><br>
+        <input type="radio" id="j" name="stack" value="javafullsatck">
+        <label for="j">javafullsatck</label><br>
+        <input type="radio" id="m" name="stack" value="mernstack">
+        <label for="m">mernstack</label><br>
+
+        select your skills <br>
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">html</label>
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">css</label>
+        <input type="checkbox" id="js" name="skills" value="js">
+        <label for="js">js</label><br>
+
+        select your Qualification <br>
+        <select name="Qualification" id="">
+            <option value="btech">btech</option>
+            <option value="degree">degree</option>
+            <option value="mba">mba</option>
+        </select><br>
+
+        describe about your experience<br>
+        <textarea name="" id="" rows="20" cols="20"></textarea>
+
+
+
+        <button type="submit">submit</button>
+    </form>
+
+
+</body>
+
+</html>
