@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* div p{
+            border: 1px solid red;
+        }
+        div>p{
+            background:yellow;
+        }
+        p{
+            background: blue;
+            width: 50%;
+            height: 300px;
+            margin: 40px;
+            padding: 40px;
+        }
+        span{
+            background: red;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            padding: 20px;
+            display: inline-block;
+        }
+        p{
+            color:white;
+            text-align: center;
+            text-align: right;
+            text-align: left;
+            letter-spacing: 10px;
+            word-spacing: 10px;
+            line-height: 1.5;
+            box-shadow: 0px 10px 2px black;
+            font-size: 1.3rem;
+            font-family: cursive;
+            font-weight: 900;
+        }
+        h3{
+            text-shadow: 10px 5px 1px red;
+        }
+        h4{
+            text-shadow: 1px 1px 1px green;
+        } */
+        .card img{
+            width: 200px;
+            height: 100px;
+        }
+        .parent{
+            text-align: center;
+        }
+        .card{
+            background: lightcoral;
+            width: 30%;
+            display: inline-block;
+            padding: 10px;
+            margin: 10px;
+            box-shadow: 0px 0px 8px 1px black;
+            transition: all 0.5s;
+        }
+        .card:hover{
+            background: seagreen;
+            color: white;
+            transform: translate(-30px,-30px);
+            transform: rotate(10deg);
+            transform: scale(1.1);
+        }
+        .container{
+            background: lightsalmon;
+            height: 500px;
+            background-image:url(data:image/jpeg;base64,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) ;
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    combinators
+    it is used to target the html element based on the relation
+    1) descendent selector
+    it is denoted space
+    it will select all the childs
+
+    2) child selector
+    it is denoted by > symbol
+    it will select only direct child
+
+    inline block inline-block
+
+    block
+    complete space
+    it will take all the properties
+
+    inline
+    necessary space
+    we cannot apply width,height and margin top and bottom
+
+    inline-block
+    it will behave like a inline but takes properties like block level
+
+    text properties
+
+    text-align: center;
+    text-align: right;
+    text-align: left;
+
+    spacing
+    letter-spacing:10px;
+    word-spacing:10px;
+    line-height:1.5;
+
+    text-shadow:horizontaloffset verticaloffset blurradius color;
+
+    font properties
+    font-size:1.3rem;
+    font-family:cursive;
+    font-weight: 300 - 900;
+
+
+    background properties
+    hover
+    transitions -->
+
+    <!-- <div>
+        <p>paragraph1 - child</p>
+        <h1>
+            <p>paragraph2 - subchild</p>
+        </h1>
+    </div>
+    <p>
+        Lorem ipsum <span>dolor</span> sit amet, consectetur adipisicing elit. Consectetur quisquam nesciunt quod reiciendis ipsam explicabo mollitia dicta non -->
+
+    <div class="parent">
+        <div class="card">
+            <div><img src="https://nitratine.net/posts/how-to-serve-a-react-app-from-a-python-server/feature.png" alt=""></div>
+            <h1>Python FullStack</h1>
+            <p>Explore Python and React</p>
+            <button>view details</button>
+        </div>
+    </div>
+    <div class="container">content</div>
+</body>
+</html>
